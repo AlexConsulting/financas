@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mércia Oliveira — Nutricionista</title>
+<meta name="description" content="Mércia Oliveira, nutricionista. Atendimento personalizado para crianças, jovens e adultos, presencial e online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F3EA;
+    --cream:#FCFAF4;
+    --forest:#22362A;
+    --forest-soft:#345040;
+    --sage:#6C8F73;
+    --sage-pale:#DCE6DA;
+    --honey:#E0A23B;
+    --honey-deep:#C6842A;
+    --ink:#1C2A20;
+    --line: rgba(28,42,32,0.14);
+    --max: 1120px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Public Sans', sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    color:var(--forest);
+    margin:0;
+    line-height:1.12;
+  }
+  p{ margin:0; }
+  a{ color:inherit; text-decoration:none; }
+  img{ max-width:100%; display:block; }
+  .wrap{ max-width:var(--max); margin:0 auto; padding:0 32px; }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:0.001ms !important; transition-duration:0.001ms !important; }
+  }
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky; top:0; z-index:40;
+    background:rgba(246,243,234,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 32px;
+    max-width:var(--max); margin:0 auto;
+  }
+  .brand{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.28rem;
+    color:var(--forest);
+    display:flex; align-items:baseline; gap:8px;
+  }
+  .brand .dot{ color:var(--honey); }
+  nav.links{ display:flex; gap:34px; }
+  nav.links a{
+    font-size:0.94rem;
+    color:var(--forest-soft);
+    position:relative;
+    padding:4px 0;
+  }
+  nav.links a:hover{ color:var(--forest); }
+  nav.links a:focus-visible, a:focus-visible, button:focus-visible{
+    outline:2px solid var(--honey-deep); outline-offset:3px; border-radius:2px;
+  }
+  .nav-cta{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--forest);
+    color:var(--cream) !important;
+    padding:11px 20px;
+    border-radius:100px;
+    font-size:0.92rem;
+    font-weight:600;
+    transition:background 0.2s ease, transform 0.2s ease;
+  }
+  .nav-cta:hover{ background:var(--forest-soft); transform:translateY(-1px); }
+  .menu-btn{
+    display:none;
+    background:none; border:none; cursor:pointer;
+    padding:6px;
+  }
+  .menu-btn span{
+    display:block; width:24px; height:2px; background:var(--forest); margin:5px 0; border-radius:2px;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:76px 0 96px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.05fr 0.85fr;
+    gap:56px;
+    align-items:center;
+  }
+  .eyebrow{
+    font-size:0.98rem;
+    color:var(--sage);
+    font-weight:600;
+    display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:26px; height:1px; background:var(--sage);
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 4.2vw, 3.6rem);
+    margin-top:18px;
+    letter-spacing:-0.01em;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--honey-deep);
+    font-weight:500;
+  }
+  .hero p.lead{
+    margin-top:22px;
+    font-size:1.12rem;
+    color:var(--forest-soft);
+    max-width:46ch;
+  }
+  .hero-actions{
+    margin-top:34px;
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .btn-primary{
+    display:inline-flex; align-items:center; gap:10px;
+    background:#25D366;
+    color:#fff;
+    padding:15px 26px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:1rem;
+    box-shadow:0 10px 24px -10px rgba(37,211,102,0.55);
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 14px 28px -10px rgba(37,211,102,0.6); }
+  .btn-primary svg{ width:20px; height:20px; flex:none; }
+  .btn-secondary{
+    display:inline-flex; align-items:center;
+    padding:15px 24px;
+    border:1px solid var(--line);
+    border-radius:100px;
+    font-weight:600;
+    color:var(--forest);
+    transition:border-color 0.2s ease, background 0.2s ease;
+  }
+  .btn-secondary:hover{ border-color:var(--forest); background:var(--cream); }
+
+  .hero-figure{
+    position:relative;
+    display:flex; justify-content:center; align-items:center;
+  }
+  .blob{
+    position:absolute;
+    width:min(420px, 88%);
+    aspect-ratio:1;
+    background:linear-gradient(160deg, var(--sage-pale), var(--paper) 70%);
+    border-radius:62% 38% 55% 45% / 48% 52% 48% 52%;
+    z-index:0;
+  }
+  .portrait{
+    position:relative;
+    z-index:1;
+    width:min(340px, 72%);
+    aspect-ratio:1;
+    border-radius:50%;
+    overflow:hidden;
+    border:6px solid var(--cream);
+    box-shadow:0 24px 48px -18px rgba(34,54,42,0.35);
+    background:var(--sage-pale);
+  }
+  .portrait img{
+    width:100%; height:100%; object-fit:cover; object-position:center top;
+  }
+  .portrait .fallback{
+    width:100%; height:100%;
+    display:flex; align-items:center; justify-content:center;
+    flex-direction:column; gap:6px;
+    color:var(--forest-soft);
+    font-family:'Fraunces', serif;
+  }
+  .portrait .fallback .initials{ font-size:3.4rem; color:var(--forest); }
+  .portrait .fallback small{ font-family:'Public Sans', sans-serif; font-size:0.78rem; color:var(--sage); }
+
+  /* ---------- section shared ---------- */
+  section{ padding:88px 0; }
+  .section-head{ max-width:640px; }
+  .section-head .eyebrow{ margin-bottom:14px; }
+  .section-head h2{ font-size:clamp(1.9rem, 3vw, 2.5rem); }
+  .section-head p{ margin-top:16px; color:var(--forest-soft); font-size:1.05rem; }
+
+  /* ---------- sobre ---------- */
+  .sobre{ background:var(--cream); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .sobre .wrap{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:64px;
+    align-items:start;
+  }
+  .sobre-quote{
+    font-family:'Fraunces', serif;
+    font-size:1.5rem;
+    color:var(--forest);
+    line-height:1.4;
+    border-left:3px solid var(--honey);
+    padding-left:24px;
+  }
+  .sobre-body p{ color:var(--forest-soft); margin-bottom:16px; font-size:1.02rem; }
+  .credenciais{
+    margin-top:28px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+    border-top:1px solid var(--line);
+    padding-top:24px;
+  }
+  .credenciais div strong{
+    display:block; font-family:'Fraunces', serif; font-size:1.6rem; color:var(--forest);
+  }
+  .credenciais div span{ font-size:0.86rem; color:var(--sage); }
+
+  /* ---------- publico ---------- */
+  .publico .section-head{ margin:0 auto 56px; text-align:center; max-width:560px; }
+  .publico-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:0;
+    border-top:1px solid var(--line);
+  }
+  .publico-item{
+    padding:40px 32px;
+    border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .publico-item:last-child{ border-right:none; }
+  .publico-item .icon{
+    width:52px; height:52px;
+    border-radius:50%;
+    background:var(--sage-pale);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:22px;
+  }
+  .publico-item .icon svg{ width:26px; height:26px; stroke:var(--forest); }
+  .publico-item h3{ font-size:1.24rem; margin-bottom:10px; }
+  .publico-item p{ color:var(--forest-soft); font-size:0.98rem; }
+  .publico-nota{
+    margin-top:36px;
+    padding-top:28px;
+    border-top:1px solid var(--line);
+    text-align:center;
+    color:var(--forest-soft);
+    font-size:0.98rem;
+  }
+
+  /* ---------- modalidades ---------- */
+  .modalidades{ background:var(--forest); color:var(--cream); }
+  .modalidades .section-head h2{ color:var(--cream); }
+  .modalidades .section-head p{ color:rgba(252,250,244,0.7); }
+  .modal-grid{
+    margin-top:52px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+  }
+  .modal-card{
+    background:rgba(252,250,244,0.05);
+    border:1px solid rgba(252,250,244,0.14);
+    border-radius:20px;
+    padding:36px;
+  }
+  .modal-card .tag{
+    display:inline-block;
+    font-size:0.8rem;
+    font-weight:600;
+    color:var(--honey);
+    border:1px solid rgba(224,162,59,0.4);
+    padding:5px 12px;
+    border-radius:100px;
+    margin-bottom:20px;
+  }
+  .modal-card h3{ color:var(--cream); font-size:1.4rem; margin-bottom:12px; }
+  .modal-card p{ color:rgba(252,250,244,0.72); font-size:0.98rem; margin-bottom:20px; }
+  .modal-card ul{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
+  .modal-card li{
+    font-size:0.94rem; color:rgba(252,250,244,0.85);
+    display:flex; align-items:flex-start; gap:10px;
+  }
+  .modal-card li svg{ flex:none; width:16px; height:16px; margin-top:3px; stroke:var(--honey); }
+
+  /* ---------- como funciona ---------- */
+  .processo .wrap{
+    display:grid;
+    grid-template-columns:0.8fr 1.2fr;
+    gap:64px;
+  }
+  .passos{ display:flex; flex-direction:column; }
+  .passo{
+    display:grid;
+    grid-template-columns:44px 1fr;
+    gap:18px;
+    padding:26px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .passo:first-child{ padding-top:0; }
+  .passo:last-child{ border-bottom:none; }
+  .passo .num{
+    font-family:'Fraunces', serif;
+    font-size:1.1rem;
+    color:var(--honey-deep);
+    border:1px solid var(--line);
+    border-radius:50%;
+    width:44px; height:44px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .passo h3{ font-size:1.1rem; margin-bottom:6px; }
+  .passo p{ color:var(--forest-soft); font-size:0.96rem; }
+
+  /* ---------- cta final ---------- */
+  .cta-final{
+    background:var(--sage-pale);
+  }
+  .cta-final .wrap{
+    text-align:center;
+    max-width:640px;
+  }
+  .cta-final h2{ font-size:clamp(1.9rem, 3.4vw, 2.6rem); }
+  .cta-final p{ margin-top:16px; color:var(--forest-soft); font-size:1.06rem; }
+  .cta-final .hero-actions{ justify-content:center; margin-top:32px; }
+
+  /* ---------- footer ---------- */
+  footer{ background:var(--forest); color:rgba(252,250,244,0.7); padding:48px 0 28px; }
+  footer .wrap{
+    display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:24px;
+  }
+  footer .brand{ color:var(--cream); }
+  footer .foot-links{ display:flex; gap:26px; flex-wrap:wrap; }
+  footer .foot-links a:hover{ color:var(--cream); }
+  .foot-bottom{
+    max-width:var(--max); margin:36px auto 0; padding:20px 32px 0;
+    border-top:1px solid rgba(252,250,244,0.12);
+    font-size:0.82rem;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+
+  /* ---------- whatsapp floating button ---------- */
+  .whats-float{
+    position:fixed;
+    right:24px; bottom:24px;
+    z-index:50;
+    background:#25D366;
+    width:60px; height:60px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 12px 26px -8px rgba(37,211,102,0.6);
+    transition:transform 0.2s ease;
+  }
+  .whats-float:hover{ transform:scale(1.06); }
+  .whats-float svg{ width:30px; height:30px; }
+
+  /* ---------- mobile ---------- */
+  @media (max-width: 860px){
+    .wrap{ padding:0 22px; }
+    nav.links{ display:none; }
+    .menu-btn{ display:block; }
+    .nav-cta{ display:none; }
+    .hero .wrap{ grid-template-columns:1fr; }
+    .hero{ padding:44px 0 64px; text-align:left; }
+    .hero-figure{ order:-1; margin-bottom:8px; }
+    .sobre .wrap{ grid-template-columns:1fr; gap:36px; }
+    .credenciais{ grid-template-columns:repeat(3,1fr); gap:14px; }
+    .publico-grid{ grid-template-columns:1fr; }
+    .publico-item{ border-right:none; }
+    .modal-grid{ grid-template-columns:1fr; }
+    .processo .wrap{ grid-template-columns:1fr; gap:36px; }
+    footer .wrap{ flex-direction:column; }
+  }
+  @media (max-width: 460px){
+    .credenciais{ grid-template-columns:1fr; gap:16px; }
+    .btn-primary, .btn-secondary{ width:100%; justify-content:center; }
+    .hero-actions{ flex-direction:column; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#topo" class="brand">Mércia Oliveira <span class="dot">•</span> Nutricionista</a>
+    <nav class="links">
+      <a href="#sobre">Sobre</a>
+      <a href="#publico">Atendimento</a>
+      <a href="#modalidades">Presencial e online</a>
+      <a href="#como-funciona">Como funciona</a>
+    </nav>
+    <a class="nav-cta" id="wa-nav" href="#" target="_blank" rel="noopener">Agendar consulta</a>
+    <button class="menu-btn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="topo">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Nutrição clínica e comportamental</p>
+        <h1>Comer bem é um cuidado que se aprende, <em>não uma regra a seguir.</em></h1>
+        <p class="lead">Sou Mércia Oliveira, nutricionista. Recebo crianças, jovens e adultos em consultas presenciais em São Bernardo do Campo ou por videochamada, com um plano pensado para a sua rotina — não o contrário.</p>
+        <div class="hero-actions">
+          <a href="#" id="wa-hero" class="btn-primary" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2.003c-5.514 0-9.997 4.483-9.997 9.997 0 1.762.462 3.484 1.34 4.997L2 22l5.117-1.341a9.96 9.96 0 0 0 4.887 1.28h.004c5.514 0 9.997-4.483 9.997-9.997 0-2.67-1.04-5.18-2.928-7.069a9.935 9.935 0 0 0-7.073-2.93zm0 18.03h-.003a8.32 8.32 0 0 1-4.24-1.162l-.304-.18-3.036.796.81-2.96-.198-.304a8.313 8.313 0 0 1-1.274-4.423c0-4.596 3.74-8.336 8.35-8.336a8.31 8.31 0 0 1 5.903 2.446 8.302 8.302 0 0 1 2.443 5.898c0 4.596-3.74 8.225-8.451 8.225z"/></svg>
+            Falar no WhatsApp
+          </a>
+          <a href="#publico" class="btn-secondary">Ver como funciona o atendimento</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <div class="blob" aria-hidden="true"></div>
+        <div class="portrait">
+          <img src="img/mercia.jpeg" alt="Foto de Mércia Oliveira, nutricionista"
+               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'fallback',innerHTML:'<span class=\'initials\'>MO</span><small>foto em breve</small>'}))">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap">
+      <p class="sobre-quote">"Cada corpo tem uma história — meu trabalho é ouvir essa história antes de propor qualquer mudança."</p>
+      <div class="sobre-body">
+        <p>Mércia Oliveira atua com nutrição clínica e comportamental, unindo escuta atenta e orientação prática. O acompanhamento é construído em conjunto com cada paciente, respeitando rotina, preferências alimentares e objetivos reais — sem dietas prontas ou fórmulas genéricas.</p>
+        <p>O consultório recebe famílias inteiras: da introdução alimentar na infância às necessidades específicas da adolescência e da vida adulta, sempre com retorno e ajustes ao longo do tempo.</p>
+        <div class="credenciais">
+          <div><strong>+10</strong><span>anos de consultório</span></div>
+          <div><strong>3</strong><span>faixas etárias atendidas</span></div>
+          <div><strong>2</strong><span>formatos: presencial e online</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="publico" id="publico">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Para quem é o atendimento</p>
+        <h2>Um cuidado que acompanha cada fase da vida</h2>
+        <p>Alimentação muda com a idade, e o acompanhamento também precisa mudar. Por isso o consultório atende três públicos, com abordagens específicas para cada um.</p>
+      </div>
+      <div class="publico-grid">
+        <div class="publico-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M6 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/></svg></div>
+          <h3>Infantil</h3>
+          <p>Introdução alimentar, seletividade e formação de hábitos, com orientação direta também para os pais.</p>
+        </div>
+        <div class="publico-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 4.6L19 9l-3.5 3.2L16.4 17 12 14.6 7.6 17l.9-4.8L5 9l4.8-1.4z"/></svg></div>
+          <h3>Jovens</h3>
+          <p>Rotina de estudos, esporte e autonomia crescente sobre as próprias escolhas alimentares.</p>
+        </div>
+        <div class="publico-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 3v5h5"/></svg></div>
+          <h3>Adultos</h3>
+          <p>Emagrecimento, performance, saúde metabólica ou reeducação alimentar, conforme o objetivo de cada fase.</p>
+        </div>
+      </div>
+      <p class="publico-nota">Todas as idades, num único cuidado contínuo: o plano acompanha o paciente conforme ele cresce e muda de fase.</p>
+    </div>
+  </section>
+
+  <section class="modalidades" id="modalidades">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Como você prefere ser atendido</p>
+        <h2>Presencial ou online — o cuidado é o mesmo</h2>
+        <p>Você escolhe o formato que couber melhor na sua rotina, sem perder a atenção individual em cada consulta.</p>
+      </div>
+      <div class="modal-grid">
+        <div class="modal-card">
+          <span class="tag">Presencial</span>
+          <h3>No consultório</h3>
+          <p>Consulta com avaliação antropométrica e mais tempo dedicado à conversa inicial e ao plano.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Avaliação física completa</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Material de apoio impresso</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Ideal para o primeiro atendimento infantil</li>
+          </ul>
+        </div>
+        <div class="modal-card">
+          <span class="tag">Online</span>
+          <h3>Por videochamada</h3>
+          <p>Mesmo acompanhamento, com a praticidade de consultar de onde você estiver.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Sem deslocamento</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Plano e retornos por aplicativo</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Boa opção para acompanhamento contínuo</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="processo" id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do primeiro contato ao seu plano alimentar</h2>
+        <p>Um caminho simples, sem burocracia, para começar o acompanhamento.</p>
+      </div>
+      <div class="passos">
+        <div class="passo">
+          <span class="num">1</span>
+          <div><h3>Chame no WhatsApp</h3><p>Você escolhe o dia e o formato — presencial ou online — direto pelo WhatsApp.</p></div>
+        </div>
+        <div class="passo">
+          <span class="num">2</span>
+          <div><h3>Consulta inicial</h3><p>Conversa detalhada sobre rotina, histórico e objetivos, além da avaliação necessária.</p></div>
+        </div>
+        <div class="passo">
+          <span class="num">3</span>
+          <div><h3>Plano sob medida</h3><p>Orientação alimentar construída para o seu dia a dia, não para um padrão genérico.</p></div>
+        </div>
+        <div class="passo">
+          <span class="num">4</span>
+          <div><h3>Acompanhamento</h3><p>Retornos periódicos para ajustar o plano conforme os resultados e a rotina mudam.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <h2>Vamos marcar a sua primeira consulta?</h2>
+      <p>É rápido: fale direto com Mércia pelo WhatsApp e combine o melhor horário para você.</p>
+      <div class="hero-actions">
+        <a href="#" id="wa-cta" class="btn-primary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2.003c-5.514 0-9.997 4.483-9.997 9.997 0 1.762.462 3.484 1.34 4.997L2 22l5.117-1.341a9.96 9.96 0 0 0 4.887 1.28h.004c5.514 0 9.997-4.483 9.997-9.997 0-2.67-1.04-5.18-2.928-7.069a9.935 9.935 0 0 0-7.073-2.93zm0 18.03h-.003a8.32 8.32 0 0 1-4.24-1.162l-.304-.18-3.036.796.81-2.96-.198-.304a8.313 8.313 0 0 1-1.274-4.423c0-4.596 3.74-8.336 8.35-8.336a8.31 8.31 0 0 1 5.903 2.446 8.302 8.302 0 0 1 2.443 5.898c0 4.596-3.74 8.225-8.451 8.225z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="#topo" class="brand">Mércia Oliveira <span class="dot">•</span> Nutricionista</a>
+      <p style="margin-top:10px; max-width:36ch; font-size:0.92rem;">Atendimento nutricional para crianças, jovens e adultos — presencial e online.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#publico">Atendimento</a>
+      <a href="#modalidades">Presencial e online</a>
+      <a href="#" id="wa-foot" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="ano"></span> Mércia Oliveira — Nutricionista</span>
+    <span>Conteúdo deste site tem caráter informativo e não substitui consulta individual.</span>
+  </div>
+</footer>
+
+<a href="#" id="wa-float" class="whats-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2.003c-5.514 0-9.997 4.483-9.997 9.997 0 1.762.462 3.484 1.34 4.997L2 22l5.117-1.341a9.96 9.96 0 0 0 4.887 1.28h.004c5.514 0 9.997-4.483 9.997-9.997 0-2.67-1.04-5.18-2.928-7.069a9.935 9.935 0 0 0-7.073-2.93zm0 18.03h-.003a8.32 8.32 0 0 1-4.24-1.162l-.304-.18-3.036.796.81-2.96-.198-.304a8.313 8.313 0 0 1-1.274-4.423c0-4.596 3.74-8.336 8.35-8.336a8.31 8.31 0 0 1 5.903 2.446 8.302 8.302 0 0 1 2.443 5.898c0 4.596-3.74 8.225-8.451 8.225z"/></svg>
+</a>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  var phone = '5511940613540';
+  var message = 'Oi Nutri, vim do site e gostaria de agendar um hor\u00e1rio com voc\u00ea :)';
+  var link = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(message);
+  ['wa-nav','wa-hero','wa-cta','wa-foot','wa-float'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.setAttribute('href', link);
+  });
+
+  var menuBtn = document.querySelector('.menu-btn');
+  var links = document.querySelector('nav.links');
+  if(menuBtn){
+    menuBtn.addEventListener('click', function(){
+      var open = links.style.display === 'flex';
+      links.style.display = open ? 'none' : 'flex';
+      links.style.cssText += 'flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--cream); padding:20px 22px; border-bottom:1px solid var(--line); gap:16px;';
+    });
+  }
+</script>
+
+</body>
+</html>
