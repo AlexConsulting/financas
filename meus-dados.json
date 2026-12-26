@@ -1,0 +1,212 @@
+{
+ "v": 1,
+ "salarios": [
+  {
+   "de": "2027-01",
+   "bruto": 12001,
+   "dep": 2,
+   "outros": 0,
+   "real": 0
+  }
+ ],
+ "cats": [
+  {
+   "id": "c0",
+   "nome": "Dízimo",
+   "grupo": "outro",
+   "previsto": 0,
+   "pct": 10,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c1",
+   "nome": "Aluguel",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 5,
+   "cartao": false
+  },
+  {
+   "id": "c2",
+   "nome": "Água",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 20,
+   "cartao": false
+  },
+  {
+   "id": "c3",
+   "nome": "Luz",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 20,
+   "cartao": false
+  },
+  {
+   "id": "c4",
+   "nome": "Internet",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 5,
+   "cartao": false
+  },
+  {
+   "id": "c5",
+   "nome": "Cartão de crédito",
+   "grupo": "divida",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 20,
+   "cartao": true
+  },
+  {
+   "id": "c6",
+   "nome": "Escola",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c7",
+   "nome": "Acordo",
+   "grupo": "divida",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c8",
+   "nome": "Mercado",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 5,
+   "cartao": false
+  },
+  {
+   "id": "c9",
+   "nome": "Gasolina",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c10",
+   "nome": "Psicóloga",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c11",
+   "nome": "Farmácia",
+   "grupo": "essencial",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c12",
+   "nome": "Diarista",
+   "grupo": "outro",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 0,
+   "cartao": false
+  },
+  {
+   "id": "c13",
+   "nome": "Sem Parar",
+   "grupo": "outro",
+   "previsto": 0,
+   "pct": 0,
+   "limite": 0,
+   "dia": 5,
+   "cartao": false
+  }
+ ],
+ "lanc": [],
+ "emprestimos": [
+  {
+   "id": "e8",
+   "nome": "8º empréstimo",
+   "parcela": 424.72,
+   "de": "2027-01",
+   "n": 18,
+   "taxa": 0
+  },
+  {
+   "id": "e9",
+   "nome": "9º empréstimo",
+   "parcela": 1049.31,
+   "de": "2027-01",
+   "n": 18,
+   "taxa": 0
+  },
+  {
+   "id": "e10",
+   "nome": "10º empréstimo",
+   "parcela": 570.07,
+   "de": "2027-01",
+   "n": 18,
+   "taxa": 0
+  },
+  {
+   "id": "e11",
+   "nome": "11º empréstimo",
+   "parcela": 181.09,
+   "de": "2027-01",
+   "n": 18,
+   "taxa": 0
+  },
+  {
+   "id": "e12",
+   "nome": "12º empréstimo",
+   "parcela": 123.33,
+   "de": "2027-01",
+   "n": 18,
+   "taxa": 0
+  },
+  {
+   "id": "e13",
+   "nome": "13º empréstimo",
+   "parcela": 64.09,
+   "de": "2027-01",
+   "n": 18,
+   "taxa": 0
+  }
+ ],
+ "reserva": {
+  "inicial": 0,
+  "meses": 3,
+  "base": "liquido",
+  "ate": "2028-06"
+ },
+ "backup": null
+}

@@ -1,0 +1,5 @@
+# Nunca publique seus dados financeiros
+meus-dados*.json
+backup-contas*.json
+contas-da-casa*.csv
+*.ics
